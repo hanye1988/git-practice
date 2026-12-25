@@ -8,3 +8,9 @@
 - git commit
 - git remote add
 - git push
+
+## 第二轮：完整修改循环
+- 修改文件后先用 git status 查看变化
+- git add . 暂存
+- git commit -m "..." 存档
+- git push 推送到 origin/main
